@@ -1,0 +1,1 @@
+MIDA processes **tasks**, JSON-specified options which specify how to conduct a site visit. Tasks include information on what data to gather, how to gather it, and where to store the data once we have it.
